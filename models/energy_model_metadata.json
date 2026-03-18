@@ -1,0 +1,21 @@
+{
+  "model_type": "Bidirectional LSTM",
+  "architecture": "BiLSTM(128) \u2192 BiLSTM(64) \u2192 Dense(32) \u2192 Dense(1)",
+  "input_shape": [
+    48,
+    24
+  ],
+  "loss_function": "huber",
+  "metrics": {
+    "mae": 0.0348,
+    "rmse": 0.0541,
+    "r2": 0.9131
+  },
+  "cities": [
+    "London",
+    "Berlin",
+    "Paris"
+  ],
+  "sequence_length": 48,
+  "data_source": "OPSD real metered grid load"
+}

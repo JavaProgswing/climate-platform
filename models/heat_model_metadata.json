@@ -1,0 +1,65 @@
+{
+  "model_type": "LGBMRegressor",
+  "target": "heat_index_tomorrow",
+  "forecast_type": "24h ahead \u2014 predicts tomorrow from today",
+  "metrics": {
+    "mae": 1.5411,
+    "rmse": 2.1731,
+    "r2": 0.9613,
+    "level_accuracy": 0.849
+  },
+  "top_features": [
+    "temp_mean",
+    "apparent_temp_max",
+    "sunshine_hours",
+    "wind_speed_max",
+    "precipitation_sum",
+    "doy_cos",
+    "temp_max",
+    "doy_sin",
+    "temp_rolling_30d",
+    "temp_anomaly"
+  ],
+  "feature_importance": {
+    "temp_mean": 1198,
+    "apparent_temp_max": 1150,
+    "sunshine_hours": 1129,
+    "wind_speed_max": 1025,
+    "precipitation_sum": 883,
+    "doy_cos": 814,
+    "temp_max": 796,
+    "doy_sin": 776,
+    "temp_rolling_30d": 749,
+    "temp_anomaly": 710,
+    "hi_rolling_7d": 691,
+    "heat_index": 682,
+    "humidity_est": 671,
+    "hi_rolling_3d": 586,
+    "temp_min": 575,
+    "temp_rolling_3d": 542,
+    "temp_rolling_14d": 527,
+    "diurnal_range": 481,
+    "temp_rolling_7d": 475,
+    "heatwave_streak": 273,
+    "latitude": 199,
+    "ndvi": 191,
+    "pop_density": 163,
+    "uhi_score": 130,
+    "month_cos": 115,
+    "longitude": 73,
+    "season": 67,
+    "month_sin": 62,
+    "heatwave_flag": 10
+  },
+  "new_features": [
+    "ndvi",
+    "uhi_score"
+  ],
+  "stress_level_thresholds": {
+    "0_normal": "HI < 27\u00b0C",
+    "1_caution": "27 \u2264 HI < 32\u00b0C",
+    "2_warning": "32 \u2264 HI < 39\u00b0C",
+    "3_danger": "39 \u2264 HI < 51\u00b0C",
+    "4_extreme": "HI \u2265 51\u00b0C"
+  }
+}

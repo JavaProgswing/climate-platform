@@ -1,0 +1,151 @@
+# ── Python ────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+parts/
+var/
+sdist/
+develop-eggs/
+.installed.cfg
+lib/
+lib64/
+*.pyo
+*.pyd
+
+# ── Virtual environments ───────────────────────────────────────────────────
+venv/
+venv_wsl/
+.venv/
+env/
+ENV/
+venv_climate/
+
+# ── Environment variables ──────────────────────────────────────────────────
+.env
+.env.local
+.env.production
+.env.development
+*.env
+
+# ── Data files ─────────────────────────────────────────────────────────────
+# Raw data — large files, re-fetchable from APIs
+data/raw/
+
+# Processed data — regeneratable from raw
+data/processed/
+
+# Keep folder structure with .gitkeep files
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/raw/flood/.gitkeep
+!data/raw/heat/.gitkeep
+!data/raw/energy/.gitkeep
+!data/processed/flood/.gitkeep
+!data/processed/heat/.gitkeep
+!data/processed/energy/.gitkeep
+
+# Keep GFD label file (small, needed for flood labelling)
+!data/raw/flood/GFD_Database.csv
+
+# ── Models ─────────────────────────────────────────────────────────────────
+# Large binaries — regeneratable by running training scripts
+models/*.pkl
+models/*.h5
+models/*.keras
+models/*.npy
+models/*.pb
+
+# Keep metadata JSON (small, useful for reference without re-running)
+!models/*.json
+!models/README.md
+
+# ── Jupyter Notebooks ──────────────────────────────────────────────────────
+.ipynb_checkpoints/
+notebooks/.ipynb_checkpoints/
+*.ipynb
+
+# ── Open-Meteo API cache ───────────────────────────────────────────────────
+.cache/
+*.cache
+http_cache/
+
+# ── Logs ───────────────────────────────────────────────────────────────────
+*.log
+logs/
+*.out
+
+# ── OS files ───────────────────────────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ── IDE / Editor ───────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+*.sublime-project
+*.sublime-workspace
+
+# ── Frontend (React) ───────────────────────────────────────────────────────
+frontend/node_modules/
+frontend/build/
+frontend/.pnp
+frontend/.pnp.js
+frontend/coverage/
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+
+# ── Backend ────────────────────────────────────────────────────────────────
+backend/__pycache__/
+backend/routers/__pycache__/
+backend/*.pyc
+
+# ── Testing ────────────────────────────────────────────────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+nosetests.xml
+coverage.xml
+*.cover
+
+# ── Large data file types ──────────────────────────────────────────────────
+*.csv
+*.xlsx
+*.xls
+*.nc
+*.netcdf
+*.h5
+*.npy
+*.npz
+
+# ── TensorFlow training artifacts ──────────────────────────────────────────
+energy_training_history.csv
+models/energy_model_best.h5
+models/energy_model_best.keras
+tensorflow_logs/
+tb_logs/
+
+# ── CUDA / GPU setup files ─────────────────────────────────────────────────
+cuda-keyring*.deb
